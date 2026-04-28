@@ -1,0 +1,50 @@
+Amount quartile edges (from 492 positives): [np.float64(0.0), np.float64(1.0), np.float64(9.25), np.float64(105.89), np.float64(inf)]
+
+=== smote_clean (ceiling) ===
+  fold 0: PR-AUC=0.8516  thr=0.9843  P_global=0.917  R_global=0.805
+  fold 1: PR-AUC=0.8166  thr=0.9890  P_global=0.936  R_global=0.805
+  fold 2: PR-AUC=0.8133  thr=0.9719  P_global=0.863  R_global=0.805
+
+=== Noised cells: smote_noised + bagged_pu_50_noised ===
+  biased_invamount  | r=0.300 | seed 42 | fold 0: smote PR-AUC=0.7134  bagged_pu_50 PR-AUC=0.7110
+  biased_invamount  | r=0.300 | seed 42 | fold 1: smote PR-AUC=0.8176  bagged_pu_50 PR-AUC=0.7048
+  biased_invamount  | r=0.300 | seed 42 | fold 2: smote PR-AUC=0.7268  bagged_pu_50 PR-AUC=0.7667
+  biased_invamount  | r=0.300 | seed 43 | fold 0: smote PR-AUC=0.7656  bagged_pu_50 PR-AUC=0.8312
+  biased_invamount  | r=0.300 | seed 43 | fold 1: smote PR-AUC=0.7806  bagged_pu_50 PR-AUC=0.8455
+  biased_invamount  | r=0.300 | seed 43 | fold 2: smote PR-AUC=0.7417  bagged_pu_50 PR-AUC=0.6803
+  biased_invamount  | r=0.300 | seed 44 | fold 0: smote PR-AUC=0.7644  bagged_pu_50 PR-AUC=0.7168
+  biased_invamount  | r=0.300 | seed 44 | fold 1: smote PR-AUC=0.7969  bagged_pu_50 PR-AUC=0.7276
+  biased_invamount  | r=0.300 | seed 44 | fold 2: smote PR-AUC=0.7155  bagged_pu_50 PR-AUC=0.7699
+  biased_invamount  | r=0.500 | seed 42 | fold 0: smote PR-AUC=0.5533  bagged_pu_50 PR-AUC=0.6634
+  biased_invamount  | r=0.500 | seed 42 | fold 1: smote PR-AUC=0.6339  bagged_pu_50 PR-AUC=0.7806
+  biased_invamount  | r=0.500 | seed 42 | fold 2: smote PR-AUC=0.5313  bagged_pu_50 PR-AUC=0.7419
+  biased_invamount  | r=0.500 | seed 43 | fold 0: smote PR-AUC=0.4835  bagged_pu_50 PR-AUC=0.6250
+  biased_invamount  | r=0.500 | seed 43 | fold 1: smote PR-AUC=0.6076  bagged_pu_50 PR-AUC=0.7732
+  biased_invamount  | r=0.500 | seed 43 | fold 2: smote PR-AUC=0.5278  bagged_pu_50 PR-AUC=0.7524
+  biased_invamount  | r=0.500 | seed 44 | fold 0: smote PR-AUC=0.5509  bagged_pu_50 PR-AUC=0.7524
+  biased_invamount  | r=0.500 | seed 44 | fold 1: smote PR-AUC=0.6677  bagged_pu_50 PR-AUC=0.6906
+  biased_invamount  | r=0.500 | seed 44 | fold 2: smote PR-AUC=0.5567  bagged_pu_50 PR-AUC=0.7448
+
+=== Per-Amount-quartile precision (mean over folds ¡Á seeds) ===
+             method     distribution  flip_rate  quartile  edge_lo  edge_hi  precision_mean  precision_std  recall_mean  recall_std  pr_auc_mean  pr_auc_std  global_precision_mean  global_recall_mean  n_pos_mean  n_runs
+bagged_pu_50_noised biased_invamount        0.3         0     0.00     1.00        0.693435       0.136925     0.777584    0.027067     0.750431    0.057442               0.738945            0.804878   22.666667       9
+bagged_pu_50_noised biased_invamount        0.3         1     1.00     9.25        0.796702       0.105791     0.791611    0.039728     0.750431    0.057442               0.738945            0.804878   59.333333       9
+bagged_pu_50_noised biased_invamount        0.3         2     9.25   105.89        0.677790       0.076586     0.875610    0.020159     0.750431    0.057442               0.738945            0.804878   40.666667       9
+bagged_pu_50_noised biased_invamount        0.3         3   105.89      inf        0.772584       0.153368     0.772980    0.041340     0.750431    0.057442               0.738945            0.804878   41.333333       9
+       smote_noised biased_invamount        0.3         0     0.00     1.00        0.750137       0.121410     0.695493    0.067380     0.758036    0.036588               0.504552            0.804878   22.666667       9
+       smote_noised biased_invamount        0.3         1     1.00     9.25        0.668425       0.129394     0.789731    0.033464     0.758036    0.036588               0.504552            0.804878   59.333333       9
+       smote_noised biased_invamount        0.3         2     9.25   105.89        0.449096       0.101306     0.884367    0.026019     0.758036    0.036588               0.504552            0.804878   40.666667       9
+       smote_noised biased_invamount        0.3         3   105.89      inf        0.378774       0.110150     0.816162    0.054928     0.758036    0.036588               0.504552            0.804878   41.333333       9
+bagged_pu_50_noised biased_invamount        0.5         0     0.00     1.00        0.763100       0.176882     0.726690    0.024647     0.724914    0.053114               0.544970            0.804878   22.666667       9
+bagged_pu_50_noised biased_invamount        0.5         1     1.00     9.25        0.770894       0.111686     0.774739    0.040338     0.724914    0.053114               0.544970            0.804878   59.333333       9
+bagged_pu_50_noised biased_invamount        0.5         2     9.25   105.89        0.539266       0.098557     0.892119    0.025801     0.724914    0.053114               0.544970            0.804878   40.666667       9
+bagged_pu_50_noised biased_invamount        0.5         3   105.89      inf        0.378345       0.136238     0.810859    0.062807     0.724914    0.053114               0.544970            0.804878   41.333333       9
+       smote_noised biased_invamount        0.5         0     0.00     1.00        0.499278       0.165016     0.642191    0.067931     0.568057    0.057656               0.075087            0.806233   22.666667       9
+       smote_noised biased_invamount        0.5         1     1.00     9.25        0.316057       0.176582     0.714442    0.039881     0.568057    0.057656               0.075087            0.806233   59.333333       9
+       smote_noised biased_invamount        0.5         2     9.25   105.89        0.074423       0.053853     0.929299    0.011837     0.568057    0.057656               0.075087            0.806233   40.666667       9
+       smote_noised biased_invamount        0.5         3   105.89      inf        0.035571       0.019620     0.910101    0.053423     0.568057    0.057656               0.075087            0.806233   41.333333       9
+        smote_clean            clean        0.0         0     0.00     1.00        0.883732       0.036335     0.795804    0.024744     0.827179    0.021251               0.905194            0.804878   22.666667       3
+        smote_clean            clean        0.0         1     1.00     9.25        0.915879       0.087940     0.799744    0.047496     0.827179    0.021251               0.905194            0.804878   59.333333       3
+        smote_clean            clean        0.0         2     9.25   105.89        0.897256       0.005276     0.863695    0.051433     0.827179    0.021251               0.905194            0.804878   40.666667       3
+        smote_clean            clean        0.0         3   105.89      inf        0.914190       0.025253     0.767424    0.036951     0.827179    0.021251               0.905194            0.804878   41.333333       3
+  wrote C:\Users\rli22\OneDrive\Desktop\SMOTE-imbalanced-class-comparison\results\phase2_quartile\figures\quartile_precision.png

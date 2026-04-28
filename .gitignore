@@ -1,0 +1,32 @@
+# Data (fetched on demand; don't commit — OpenML cache can be large)
+data/
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OpenML cache when it lands in the repo dir
+scikit_learn_data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / tooling state
+.vscode/
+.idea/
+.claude/
+
+# Results artifacts — keep the summary table committed, ignore bulky per-fold predictions
+results/raw_predictions/
